@@ -1,0 +1,42 @@
+{
+  "name": "email-system",
+  "version": "1.0.0",
+  "description": "专业的邮件发送系统，支持HTML邮件、附件发送、定时报告等功能",
+  "main": "email_system/__init__.py",
+  "scripts": {
+    "test": "python3 -m pytest tests/",
+    "lint": "flake8 email_system/",
+    "format": "black email_system/"
+  },
+  "keywords": [
+    "email",
+    "smtp",
+    "attachment",
+    "report",
+    "openclaw",
+    "ai",
+    "automation"
+  ],
+  "author": "OpenClaw AI Assistant",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/email-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/email-system/issues"
+  },
+  "homepage": "https://github.com/your-username/email-system#readme",
+  "dependencies": {},
+  "devDependencies": {},
+  "files": [
+    "email_system/",
+    "scripts/",
+    "templates/",
+    "config/",
+    "examples/",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ]
+}

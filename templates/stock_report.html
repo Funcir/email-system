@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 700px; margin: 0 auto; padding: 20px; }
+        .header { background: linear-gradient(135deg, #4CAF50 0%, #2E7D32 100%); color: white; padding: 30px; text-align: center; border-radius: 15px 15px 0 0; }
+        .content { background: #f8f9fa; padding: 40px; border-radius: 0 0 15px 15px; }
+        .info-box { background: white; padding: 25px; border-radius: 10px; margin: 20px 0; box-shadow: 0 3px 10px rgba(0,0,0,0.1); }
+        .attachment { background: #e8f5e9; padding: 20px; border-radius: 8px; border-left: 4px solid #4CAF50; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📈 股票分析报告</h1>
+            <p>专业技术分析 | 数据驱动决策</p>
+            <p>{{report_date}}</p>
+        </div>
+        
+        <div class="content">
+            <div class="info-box">
+                <h2>✅ 报告已生成</h2>
+                <p>股票技术分析报告已成功生成并附加在此邮件中。</p>
+            </div>
+            
+            <div class="attachment">
+                <h3>📎 附件信息</h3>
+                <p><strong>文件名称:</strong> {{file_name}}</p>
+                <p><strong>文件大小:</strong> {{file_size}} KB</p>
+                <p><strong>生成时间:</strong> {{file_time}}</p>
+                <p><strong>包含内容:</strong></p>
+                <ul>
+                    <li>📊 技术指标分析</li>
+                    <li>📈 趋势线图表</li>
+                    <li>🎯 买卖信号提示</li>
+                    <li>⚠️ 风险等级评估</li>
+                    <li>💡 投资建议</li>
+                </ul>
+                <p>请下载附件查看完整报告。</p>
+            </div>
+            
+            {{#if analysis_summary}}
+            <div class="info-box">
+                <h3>🔍 分析概要</h3>
+                <ul>
+                    {{#each analysis_summary}}
+                    <li>{{this}}</li>
+                    {{/each}}
+                </ul>
+            </div>
+            {{/if}}
+            
+            <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e0e0e0; color: #666; font-size: 0.9em;">
+                <p>此报告由 OpenClaw AI Assistant 自动生成并发送</p>
+                <p>服务器: {{server_info.ip}} | 技能: {{server_info.skills}}</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "sender_email": "your_email@163.com",
+  "sender_password": "your_auth_code_here",
+  "smtp_server": "smtp.163.com",
+  "smtp_port": 465,
+  "default_recipient": "recipient@example.com",
+  "enable_ssl": true,
+  "timeout": 30,
+  "debug": false
+}
